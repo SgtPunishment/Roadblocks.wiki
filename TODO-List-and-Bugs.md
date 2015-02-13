@@ -5,6 +5,8 @@
 4. Drop Metadata Item when meta block is broken
 5. Maybe create own speed potion? (To disable speed boost icon (see Bug #3))
 6. Possibly (UNLIKELY) replicate Carpenters Blocks functionality (Blank block that takes on properties of blocks right clicked onto it)
+7. Add sound effect to block state change
+
 
 ***
 
